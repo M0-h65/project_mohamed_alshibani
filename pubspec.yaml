@@ -1,0 +1,19 @@
+name: mina_app
+version: 1.0.0
+description: تطبيق تسجيل دخول وقائمة CRUD
+publish_to: 'none'
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
